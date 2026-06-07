@@ -1,0 +1,6 @@
+{
+  "name": "MoneyFlow",
+  "description": "Une application de gestion financière personnelle 100% offline, moderne, minimaliste et fluide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
